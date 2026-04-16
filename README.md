@@ -11,9 +11,11 @@ This project presents the design of a 3-cell (3S) Lithium-ion Battery Management
 - Cell voltage monitoring
 - Reliable battery safety design
 
-🔹 Schematic
+🔹 Schematic,PCB Layout & 3D View
 The complete schematic is available in this repository:
 - 3S_BMS_Schematic_BQ77915.pdf
+- 3S_BMS_Gerber_Files.zip
+- PCB_3D_View.png
 
 🔹 Tools & Technologies
 - EasyEDA (PCB & schematic design)
