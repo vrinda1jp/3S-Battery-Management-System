@@ -1,2 +1,26 @@
-# 3S-Battery-Management-System
-Design and development of a 3-cell (3S) Li-ion Battery Management System (BMS) including PCB schematic, protection circuitry, and cell balancing. Built using EasyEDA with focus on overcharge, over-discharge, and short-circuit protection.
+3S Battery Management System (BMS)
+
+🔹 Project Overview
+
+This project presents the design of a 3-cell (3S) Lithium-ion Battery Management System (BMS) using the BQ77915 protection IC. The system ensures safe battery operation through multiple protection mechanisms.
+
+🔹 Key Features
+- Overcharge Protection
+- Over-discharge Protection
+- Short-circuit Protection
+- Cell voltage monitoring
+- Reliable battery safety design
+
+🔹 Schematic
+The complete schematic is available in this repository:
+- 3S_BMS_Schematic_BQ77915.pdf
+
+🔹 Tools & Technologies
+- EasyEDA (PCB & schematic design)
+- BQ77915 Battery Protection IC
+- Embedded Electronics Design Concepts
+
+🔹 Applications
+- Battery packs
+- Portable electronics
+- Small EV systems
